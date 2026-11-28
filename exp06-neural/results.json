@@ -1,0 +1,63 @@
+{
+  "init_loss": 0.2748629616482994,
+  "rows": [
+    {
+      "lr": 0.05,
+      "final": 0.0023148689882716935,
+      "preds": [
+        0.039,
+        0.953,
+        0.954,
+        0.058
+      ],
+      "correct": true,
+      "epoch_mse_below_0p01": 10851
+    },
+    {
+      "lr": 0.5,
+      "final": 0.00011144618732742144,
+      "preds": [
+        0.008,
+        0.989,
+        0.991,
+        0.013
+      ],
+      "correct": true,
+      "epoch_mse_below_0p01": 1086
+    },
+    {
+      "lr": 2.0,
+      "final": 2.455286480396732e-05,
+      "preds": [
+        0.004,
+        0.995,
+        0.996,
+        0.006
+      ],
+      "correct": true,
+      "epoch_mse_below_0p01": 272
+    },
+    {
+      "lr": 10.0,
+      "final": 5.80714908805519e-06,
+      "preds": [
+        0.002,
+        0.998,
+        0.998,
+        0.003
+      ],
+      "correct": true,
+      "epoch_mse_below_0p01": 70
+    }
+  ],
+  "zero_init": {
+    "final": 0.25,
+    "preds": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "hidden_cols_identical": true
+  }
+}

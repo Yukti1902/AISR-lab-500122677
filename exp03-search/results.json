@@ -1,0 +1,35 @@
+{
+  "H": 23,
+  "W": 35,
+  "open": 378,
+  "bfs": {
+    "expanded": 274,
+    "path_len": 81,
+    "steps": 80,
+    "valid": true,
+    "peak_frontier": 7,
+    "mean_frontier": 3.9194139194139193
+  },
+  "dfs": {
+    "expanded": 109,
+    "path_len": 109,
+    "steps": 108,
+    "valid": true,
+    "peak_frontier": 8,
+    "mean_frontier": 5.064814814814815
+  },
+  "goal2": {
+    "goal": [
+      21,
+      1
+    ],
+    "bfs": [
+      145,
+      49
+    ],
+    "dfs": [
+      194,
+      161
+    ]
+  }
+}
