@@ -1,0 +1,8 @@
+date       2026-11-29 00:53:02
+machine    Windows-10-10.0.26200-SP0 / Intel64 Family 6 Model 140 Stepping 2, GenuineIntel
+python     3.11.18
+pybullet   API 202010061
+numpy      2.4.6
+sklearn    1.9.1
+matplotlib 3.11.2
+mode       full
